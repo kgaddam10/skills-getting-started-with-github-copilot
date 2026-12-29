@@ -33,7 +33,7 @@ FastAPI's test client) and run the backend test suite:
 
 ```sh
 pip install -r requirements.txt
-python -m unittest discover -s tests -p 'test_*.py' -v
+python -m pytest tests -v
 ```
 
 ## API Endpoints
